@@ -11,7 +11,6 @@ createRoot(document.getElementById('root')).render(
     <StoreProvider>
       <App />
     </StoreProvider>
-    
     </BrowserRouter>
   </StrictMode>,
 )
